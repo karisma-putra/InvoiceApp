@@ -1,0 +1,10 @@
+=== INVOICE ===
+ID: 123
+Tanggal: 16-06-2026
+
+Items:
+  Air mineral: 2 x Rp 1,000
+
+Subtotal: Rp 2,000
+Pajak: Rp 200
+TOTAL: Rp 2,200
